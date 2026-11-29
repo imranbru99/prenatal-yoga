@@ -248,5 +248,7 @@ Staff: desk check-ins and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
